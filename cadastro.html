@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Construcraft - Cadastro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body bgcolor="#f3f3f3">
+
+    <table border="1" width="100%">
+       
+        <tr>
+            <td height="100px">
+                <h1 align="center"> Construcraft </h1>
+                <h2 align="center">Materiais de construção com qualidade e preço justo</h2>
+            </td>
+        </tr>
+
+       
+        <tr>
+            <td height="50px" align="center">
+               
+                    <nav>
+                        <a href="index.html">Produtos</a> &nbsp;◆&nbsp;
+                        <a href="promocoes.html">Promoções</a> &nbsp;◆&nbsp;
+                        <a href="sobre.html">Sobre nós</a> &nbsp;◆&nbsp;
+                        <a href="cadastro.html">Cadastro</a> &nbsp;◆&nbsp;
+                        <a href="contato.html">Contato</a>
+                    </nav>
+                
+            </td>
+        </tr>
+
+        
+        <tr>
+            <td>
+                <h2 align="center">Cadastro</h2>
+
+                <table border="1" width="60%" align="center">
+                    <tr>
+                        <td align="center">
+                            <form method="post" action="#">
+                                <p>
+                                    Nome completo:<br>
+                                    <input type="text" name="nome" size="40" required>
+                                </p>
+                                <p>
+                                    E-mail comercial:<br>
+                                    <input type="email" name="email" size="40" required>
+                                </p>
+                                <p>
+                                    CPF/CNPJ:<br>
+                                    <input type="text" name="doc" size="40">
+                                </p>
+                                <p>
+                                    Telefone/WhatsApp:<br>
+                                    <input type="tel" name="telefone" size="40">
+                                </p>
+                                <p>
+                                    Tipo de cliente:<br>
+                                    <input type="radio" name="tipo" value="pessoa"> Pessoa física
+                                    <input type="radio" name="tipo" value="empresa"> Empresa/Condomínio
+                                </p>
+                                <p>
+                                    Receber novidades por e-mail:
+                                    <input type="checkbox" name="news" value="sim"> Sim
+                                </p>
+                                <p>
+                                    <input type="submit" value="Cadastrar">
+                                    <input type="reset" value="Limpar">
+                                </p>
+                            </form>
+                        </td>
+                    </tr>
+                </table>
+
+              
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
